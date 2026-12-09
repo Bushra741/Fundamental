@@ -35,7 +35,23 @@ $hour = date('H');
 
 echo $time . ' och ' . $hour;
 echo '<br><br>';
-echo $hour < $time ? $time : 'Du har lyckats pricka in exakt en hel timme';
+echo date('i:s') == '00:00'
+    ? 'Det är exakt en hel timme!'
+    : 'Det är inte exakt en hel timme.';
 // ett betydligt mer intressant exempel kan vara när vi undersöker om en viss post,
 // som kommentarer/blogg finns eller inte
+
+$text = "Hej Anna Hur mår du?";
+
+$que = "Anna";
+
+$replace = "Buuuh";
+
+$result = str_replace("?", "!", $text);
+
+echo $result . '<br>';
+
+
+
+
 ?>

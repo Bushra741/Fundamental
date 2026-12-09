@@ -15,6 +15,7 @@ $age = 27; // integers
 $kinder_age = 1.5; //float
 $is_teacher = true; //boolean
 echo $aName . ' ' . $age . ' is a nice guy: ';
+echo "$aName is $age years old.";
 var_export($is_teacher);
 echo '<br><br>';
 
@@ -37,9 +38,9 @@ $students = [
     [
         'name' => 'Anton Presley',
         'age' => 'avliden'
-    ]
-];
-
+    ] 
+]; // Multidimensionella arrayer
+ 
 var_dump($studentsFirstName);
 echo '<br><br>';
 echo $studentsFirstName['s1'] . ' och ' . $studentsFirstName['s3'] . '<br><br>';
@@ -50,6 +51,7 @@ echo '<br><br>';
 echo json_encode($students); //kan bli problem med åäö...
 echo '<br><br>';
 var_dump(json_encode($students));
+// omvandla Php till Json
 
 //calculating
 $x = '5' + '5';

@@ -5,6 +5,11 @@
         setcookie('name', htmlspecialchars($_POST['name']), time() +  300);
     }
 
+    if(isset($_POST['class']))
+        {
+            setcookie('class', htmlspecialchars($_POST['class']), time() - 3600);
+        }
+
     // Radera en cookie genom att sätta utgångstiden till det förflutna:
     // setcookie('name', '', time() - 3600);
 ?>
@@ -22,10 +27,18 @@
         <label for="name">Namn</label><br>
         <input type="text" name="name"><br><br>
         <input type="submit" name="submit">
-    </form>
+
+        <lable for="class">Class</Lable><br>
+        <input type="text" name="class"><br><br>
+        <input type = "submit" class= "submit">
+        
+     </form>
     <?php
         if(isset($_COOKIE['name'])){
             echo '<h2>' . $_COOKIE['name'] .'</h2>';
+        }
+        if(isset($_COOKIE['class'])){
+            echo'<h2>' . $_COOKIE['class' . '</h2>'];
         }
     ?>
 </body>

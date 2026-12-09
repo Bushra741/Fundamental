@@ -31,4 +31,17 @@
     }
     echo '<br>';
     var_dump($posts);
+
+
+    $fruits = [
+        'apple'
+        ,'mango',
+        'orange',
+        'kiwi'
+    ];
+    foreach($fruits as $keys => $value){
+        echo $keys. ''. $value . '<br>';
+    }
+    echo '<br>';
+    var_dump($fruits);
 ?>

@@ -1,6 +1,7 @@
 <?php
-    $string = 'Hello there!';
-
+    $dator = "Vad heter du ??";
+    echo str_replace('heter', 'gör', $dator);
+    $string = "Hello world";
     echo strlen($string) . '<br>';
     echo strpos($string, 't') . '<br>';
     echo strrpos($string, 't') . '<br>';

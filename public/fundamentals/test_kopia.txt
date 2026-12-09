@@ -1,0 +1,3 @@
+Rad 1: Ursprunglig text.
+Rad 2: Mer originaltext.
+Rad 3: Tillagd med läge 'a'.

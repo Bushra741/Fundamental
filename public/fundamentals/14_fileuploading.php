@@ -52,5 +52,9 @@
         <hr>
         <input type="submit" name="submit">
     </form>
+    <form action="upload.php" method="post" enctype="multipart/form-data">
+    <input type="file" name="min_fil" required>
+    <button type="submit">Ladda upp</button>
+</form>
 </body>
 </html>

@@ -1,0 +1,3 @@
+Första raden i textfilen.
+Andra raden med lite mer text.
+Tredje raden & specialtecken <test>.

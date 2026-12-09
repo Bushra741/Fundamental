@@ -10,6 +10,13 @@
         echo ' ' . $age;
         echo $_POST['email'];
     }    
+
+    if(isset($_POST['sumbit'])){
+        $class = htmlspecialchars($_POST['class']);
+        $session = filter_input(INPUT_POST, 'age', FILTER_SANITIZE_NUMBER_INT);
+        echo $class;
+        print($session);
+    }
 ?>
 
 <!DOCTYPE html>
@@ -41,12 +48,9 @@
         </div>
     </form>
 
-    <? pho 
+    <?php
         echo htmlspecialchars(
-        $_POST['email'],
-        ENT_QUOTES,
-        'UTF-8'
-            );
+        $_POST['email']);
 
         $email = filter_input(
             INPUT_POST,
@@ -54,10 +58,11 @@
             FILTER_VALIDATE_EMAIL
         );
 
-        if ($email !== false && $email !== null) {
-            echo htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
-        } else {
-            echo 'Ogiltig e-postadress';
+        if($email !== false && $email !== null) {
+            echo htmlspecialchars($email);
+        }
+        else{
+            echo 'Ogiltigt e-post';
         }
 
        ?>

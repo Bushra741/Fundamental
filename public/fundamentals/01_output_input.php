@@ -1,9 +1,11 @@
 <?php
-    echo 121 . ' Go go go' . ' ' . 12,5 . '<br><br>';
+    echo 121 . '' . ' Go go go' . '<br><br>';
+    echo  'Lets go' . ' ' . 12,5 . '<br><br>';
     print 4567 . '<br><br>';
     print_r('Tu-di-loo ...' . '<br><br>');
     var_dump([12,35,254, '<br>'], true, "Hello" . '<br><br>');
     var_export(['Ett', 'Två', 1234, false]);
+    
 ?> <!-- många använder inte sluttaggen vid till exempel include() och require(), men är oftast rekommederat annars --> 
 
 <!DOCTYPE html>
@@ -16,5 +18,6 @@
 </head>
 <body>
     <h1><?php echo 'Post one';  ?></h1>
+    <h6><?php echo 'Post one: 1';  ?></h6>
 </body>
 </html>
